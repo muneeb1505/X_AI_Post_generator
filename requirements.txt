@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain_google_genai
+google-generativeai
+dotenv
+langchain-community
+langchain-ollama
+langchain-huggingface
